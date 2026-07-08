@@ -1,0 +1,40 @@
+# ── Checkpoints ──
+checkpoints/
+*.pt
+*.pth
+
+# ── Data ──
+data/*.tsv
+data/*.txt
+data/*.csv
+
+# ── Tokenizer model (학습된 바이너리) ──
+tokenizer/spm.model
+tokenizer/spm.vocab
+
+# ── Logs ──
+logs/
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── 가상환경 ──
+venv/
+env/
+.env
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── 임시 파일 ──
+*.tmp
+*.log
